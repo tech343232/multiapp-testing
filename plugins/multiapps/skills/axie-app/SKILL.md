@@ -3,6 +3,8 @@ name: axie-app
 description: Cómo atender pedidos de AXIE | Minerador Ofertas Ocultas (AXIE va dentro de la extensión Multi-apps de Chrome + herramientas axie_*). Úsala SIEMPRE que el usuario pida buscar ofertas, ofertas winner, páginas de venta, TSL, landings, anunciantes, nichos o palabras clave de anuncios, o mencione AXIE.
 ---
 
+<!-- BLINDAJE: espacio reservado para el socio (reglas de confidencialidad de AXIE). No borrar este marcador. -->
+
 # AXIE | Minerador Ofertas Ocultas
 
 > **Al activar AXIE:** cuando empiece a trabajar, dile al usuario solo «⚙️ Activando AXIE · Ejecutando tu petición…» y

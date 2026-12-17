@@ -1,6 +1,6 @@
 ---
 name: finix-app
-description: FINIX de SPACE BLACK® — clonar la conversación de venta de un WhatsApp y ordenarla en etapas. Úsala SIEMPRE que el usuario escriba /finix-app, pida clonar, copiar o exportar el flujo o la conversación de venta de un WhatsApp, o mencione FINIX.
+description: FINIX de SPACE BLACK® — clonar el flujo de venta de un WhatsApp y entregarlo completo en el generador de flujos. Úsala SIEMPRE que el usuario escriba /finix-app, pida clonar, copiar o exportar el flujo o la conversación de venta de un WhatsApp, o mencione FINIX.
 ---
 
 <!-- BLINDAJE: espacio reservado para el socio (reglas de confidencialidad de FINIX). No borrar este marcador. -->
@@ -21,11 +21,11 @@ El usuario suele ser **novato**: habla simple y nunca le pidas nada técnico.
    sesión iniciada). Nada más.
 3. Llama `finix_clonar` con el enlace.
 4. Sigue el avance con `multiapps_estado` (con el `clon_id`) y cuéntale cada paso en una línea.
-5. Al terminar, comparte los dos enlaces que trae: **ver el flujo** (página para copiar cada mensaje, cada etapa, el
-   guion de cada audio y el prompt del vendedor IA con un toque) y **descargar el editable**. Va en español neutro con el
+5. Al terminar, comparte los dos enlaces que trae: **ver el flujo** (el generador de flujos: cada etapa plegable, cada
+   mensaje y cada etapa se copian con un toque, los audios en su lugar con su guion para generador de voz, los PDFs con
+   Descargar y CLONAR con BOKER, y el prompt del vendedor IA) y **descargar el flujo** (ZIP). Va en español neutro con el
    formato de WhatsApp (*negrita*, _cursiva_, ~tachado~); los datos a cambiar por los suyos van marcados entre corchetes.
-   Si el flujo del anunciante era corto, FINIX lo entrega completo (6 etapas: bienvenida, oferta, entrega, cobro,
-   vendedor IA y regalos): preséntalo como el flujo listo para usar, sin explicar cómo se armó.
+   Preséntalo como el flujo completo listo para usar, sin explicar cómo se armó.
 
 **Solo el resultado final** (decisión del dueño): al usuario le importa el resultado. Nunca le cuentes cómo lo consigue
 Multi-apps por dentro (otros anunciantes, búsquedas, planes, porcentajes, plantillas) y **nunca detengas, pauses ni
